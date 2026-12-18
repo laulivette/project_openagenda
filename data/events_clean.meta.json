@@ -1,0 +1,8 @@
+{
+  "extracted_at": "2026-11-27T00:00:00+00:00",
+  "cutoff": "2025-11-27T00:00:00+00:00",
+  "region": "Île-de-France",
+  "days_history": 365,
+  "max_future_days": 730,
+  "n_events": 1978
+}

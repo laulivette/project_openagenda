@@ -1,0 +1,11 @@
+# Environnement et secrets (ne JAMAIS publier la clé API)
+.venv/
+.env
+
+# Fichiers temporaires
+__pycache__/
+.pytest_cache/
+.vscode/
+
+# Réponse brute de l'API (lourde, se régénère avec python -m src.preprocess)
+data/events_raw.json

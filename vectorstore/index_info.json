@@ -1,0 +1,10 @@
+{
+  "embedding_model": "mistral-embed",
+  "n_events": 1978,
+  "n_chunks": 2563,
+  "vector_dimension": 1024,
+  "chunk_size": 800,
+  "chunk_overlap": 100,
+  "region": "Île-de-France",
+  "built_at": "2026-12-10T14:43:27.646471+00:00"
+}

@@ -1,0 +1,25 @@
+name: Tests
+
+# Lance les tests unitaires à chaque push et à chaque pull request.
+on:
+  push:
+  pull_request:
+
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Récupérer le code
+        uses: actions/checkout@v4
+
+      - name: Installer Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Installer les dépendances
+        run: pip install -r requirements.txt
+
+      - name: Lancer les tests (aucune clé API nécessaire : les modèles sont simulés)
+        run: python -m pytest -q

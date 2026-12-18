@@ -1,0 +1,251 @@
+[
+  {
+    "id": "q01",
+    "type": "date",
+    "question": "Quand a lieu l'événement « Boostez votre idée d'entreprise engagée » ?",
+    "reference_answer": "L'événement « Boostez votre idée d'entreprise engagée » a lieu le 02/10/2026.",
+    "expected_uids": [
+      "72123633"
+    ],
+    "source": "auto"
+  },
+  {
+    "id": "q02",
+    "type": "date",
+    "question": "Quand a lieu l'événement « À la recherche des canards perdus - cartographie 1 » ?",
+    "reference_answer": "L'événement « À la recherche des canards perdus - cartographie 1 » a lieu le 25/04/2027.",
+    "expected_uids": [
+      "43983186"
+    ],
+    "source": "auto"
+  },
+  {
+    "id": "q03",
+    "type": "date",
+    "question": "Quand a lieu l'événement « GRUFFALO, DE PERE EN FILS » ?",
+    "reference_answer": "L'événement « GRUFFALO, DE PERE EN FILS » a lieu le 11/11/2026.",
+    "expected_uids": [
+      "45397398"
+    ],
+    "source": "auto"
+  },
+  {
+    "id": "q04",
+    "type": "date",
+    "question": "Quand a lieu l'événement « Semaine du Numérique édition 2026 - Venez découvrir les métiers de l'IA » ?",
+    "reference_answer": "L'événement « Semaine du Numérique édition 2026 - Venez découvrir les métiers de l'IA » a lieu le 21/09/2026.",
+    "expected_uids": [
+      "47329826"
+    ],
+    "source": "auto"
+  },
+  {
+    "id": "q05",
+    "type": "date",
+    "question": "Quand a lieu l'événement « Journée de l’alternance » ?",
+    "reference_answer": "L'événement « Journée de l’alternance » a lieu le 15/10/2026.",
+    "expected_uids": [
+      "97240433"
+    ],
+    "source": "auto"
+  },
+  {
+    "id": "q06",
+    "type": "date",
+    "question": "Quand a lieu l'événement « Préparer ma recherche d'emploi » ?",
+    "reference_answer": "L'événement « Préparer ma recherche d'emploi » a lieu le 13/01/2026.",
+    "expected_uids": [
+      "65951349"
+    ],
+    "source": "auto"
+  },
+  {
+    "id": "q07",
+    "type": "date",
+    "question": "Quand a lieu l'événement « Mon porte-bonheur » ?",
+    "reference_answer": "L'événement « Mon porte-bonheur » a lieu le 27/10/2026.",
+    "expected_uids": [
+      "6968869"
+    ],
+    "source": "auto"
+  },
+  {
+    "id": "q08",
+    "type": "date",
+    "question": "Quand a lieu l'événement « Genesis Owusu » ?",
+    "reference_answer": "L'événement « Genesis Owusu » a lieu le 24/11/2026.",
+    "expected_uids": [
+      "20634519"
+    ],
+    "source": "auto"
+  },
+  {
+    "id": "q09",
+    "type": "lieu",
+    "question": "Où se déroule l'événement « Exposition \"La Boldoflorine, l'usine et sa célèbre tisane\" » ?",
+    "reference_answer": "L'événement « Exposition \"La Boldoflorine, l'usine et sa célèbre tisane\" » se déroule à : Donjon de Houdan, Place de la Tour 78550 Houdan, 78550 Houdan.",
+    "expected_uids": [
+      "4399972"
+    ],
+    "source": "auto"
+  },
+  {
+    "id": "q10",
+    "type": "lieu",
+    "question": "Où se déroule l'événement « Les Matinées de l'Intérim - Permanence RANDSTAD pour CSP » ?",
+    "reference_answer": "L'événement « Les Matinées de l'Intérim - Permanence RANDSTAD pour CSP » se déroule à : Agence Mitry-Mory, 77290 Mitry-Mory, 77230 Mitry-Mory.",
+    "expected_uids": [
+      "38951445"
+    ],
+    "source": "auto"
+  },
+  {
+    "id": "q11",
+    "type": "lieu",
+    "question": "Où se déroule l'événement « Recrutement et formation d'Agents Machinistes en Propreté (H/F) en alternance » ?",
+    "reference_answer": "L'événement « Recrutement et formation d'Agents Machinistes en Propreté (H/F) en alternance » se déroule à : Créteil - Agence Saint-Ouen-l'Aumone, 94000 Créteil, 94000 Créteil.",
+    "expected_uids": [
+      "43775074"
+    ],
+    "source": "auto"
+  },
+  {
+    "id": "q12",
+    "type": "lieu",
+    "question": "Où se déroule l'événement « Exposition - Cheryl Marie Wade, reine-mère des noueux. Lucie Camous et Etienne Chosson » ?",
+    "reference_answer": "L'événement « Exposition - Cheryl Marie Wade, reine-mère des noueux. Lucie Camous et Etienne Chosson » se déroule à : Palais de Tokyo, 13 Avenue du Président Wilson, 75016 Paris, France, 75016 Paris.",
+    "expected_uids": [
+      "10471194"
+    ],
+    "source": "auto"
+  },
+  {
+    "id": "q13",
+    "type": "lieu",
+    "question": "Où se déroule l'événement « Présentation exceptionnelle - DITES-LUI QUE JE L'AIME » ?",
+    "reference_answer": "L'événement « Présentation exceptionnelle - DITES-LUI QUE JE L'AIME » se déroule à : Sept Parnassiens, 98 Bd du Montparnasse, Paris, 75006 Paris.",
+    "expected_uids": [
+      "25095664"
+    ],
+    "source": "auto"
+  },
+  {
+    "id": "q14",
+    "type": "lieu",
+    "question": "Où se déroule l'événement « RENCONTRE EMPLOI HANDICAP DE MELUN CRENEAU 10H » ?",
+    "reference_answer": "L'événement « RENCONTRE EMPLOI HANDICAP DE MELUN CRENEAU 10H » se déroule à : Melun - DT 77 Seine-et-Marne, 77000 Melun, 77000 Melun.",
+    "expected_uids": [
+      "99227874"
+    ],
+    "source": "auto"
+  },
+  {
+    "id": "q15",
+    "type": "lieu",
+    "question": "Où se déroule l'événement « Ôlô, un regard sur l'enfance » ?",
+    "reference_answer": "L'événement « Ôlô, un regard sur l'enfance » se déroule à : Espace 93, 3, place de l’Orangerie 93390 Clichy-sous-Bois, 93390 Clichy-sous-Bois.",
+    "expected_uids": [
+      "79951490"
+    ],
+    "source": "auto"
+  },
+  {
+    "id": "q16",
+    "type": "lieu",
+    "question": "Où se déroule l'événement « Stage de remobilisation par le sport Association Sportive de Tennis de Montreuil » ?",
+    "reference_answer": "L'événement « Stage de remobilisation par le sport Association Sportive de Tennis de Montreuil » se déroule à : Agence Montreuil sous Bois, 93100 Montreuil, 93100 Montreuil.",
+    "expected_uids": [
+      "1249745"
+    ],
+    "source": "auto"
+  },
+  {
+    "id": "q17",
+    "type": "ville_mois",
+    "question": "Quels événements ont lieu à Saint-Hilarion en septembre 2026 ?",
+    "reference_answer": "À Saint-Hilarion en septembre 2026 : « Vide-greniers organisé par l'ACL et l'APC » (le 13/09/2026).",
+    "expected_uids": [
+      "75518914"
+    ],
+    "source": "auto"
+  },
+  {
+    "id": "q18",
+    "type": "ville_mois",
+    "question": "Quels événements ont lieu à Louvres en juin 2026 ?",
+    "reference_answer": "À Louvres en juin 2026 : « Orville Tattoo & Beer Festival » (du 12/06/2026 au 13/06/2026); « Jeu de piste sur le site archéologique » (le 14/06/2026).",
+    "expected_uids": [
+      "79866485",
+      "23723801"
+    ],
+    "source": "auto"
+  },
+  {
+    "id": "q19",
+    "type": "ville_mois",
+    "question": "Quels événements ont lieu à Les Mureaux en octobre 2026 ?",
+    "reference_answer": "À Les Mureaux en octobre 2026 : « #MRS #RECRUTEMENT SANS CV : 8 conducteurs de ligne agro-alimentaire H/F pour BARRY CALBAUT Hardricourt » (le 09/10/2026); « E-TONOMY : Le Forum de la découverte des métiers du soin » (le 27/10/2026); « E-TONOMY : Le Forum de la découverte des métiers du soin » (le 27/10/2026).",
+    "expected_uids": [
+      "30423229",
+      "68370144",
+      "88006947"
+    ],
+    "source": "auto"
+  },
+  {
+    "id": "q20",
+    "type": "ville_mois",
+    "question": "Quels événements ont lieu à Maisons-Alfort en septembre 2026 ?",
+    "reference_answer": "À Maisons-Alfort en septembre 2026 : « Rencontre et opportunités dans le IT et le numérique chez Auberon IT » (le 21/09/2026); « Réunion d'information sur les métiers de l'industrie » (le 28/09/2026); « Google Ateliers Numériques : Je découvre le Certificat Professionnel Google IA » (le 30/09/2026).",
+    "expected_uids": [
+      "88642379",
+      "50859177",
+      "99524611"
+    ],
+    "source": "auto"
+  },
+  {
+    "id": "q21",
+    "type": "ville_mois",
+    "question": "Quels événements ont lieu à Gennevilliers en novembre 2025 ?",
+    "reference_answer": "À Gennevilliers en novembre 2025 : « Visite de l'entreprise Sprint » (le 28/11/2025).",
+    "expected_uids": [
+      "85539135"
+    ],
+    "source": "auto"
+  },
+  {
+    "id": "q22",
+    "type": "ville_mois",
+    "question": "Quels événements ont lieu à Auvers-sur-Oise en mai 2026 ?",
+    "reference_answer": "À Auvers-sur-Oise en mai 2026 : « OKA » (le 20/05/2026).",
+    "expected_uids": [
+      "6263850"
+    ],
+    "source": "auto"
+  },
+  {
+    "id": "q23",
+    "type": "hors_perimetre",
+    "question": "Quels concerts de jazz y a-t-il à Marseille ce mois-ci ?",
+    "reference_answer": "Aucune information disponible : les événements couverts se limitent à l'Île-de-France.",
+    "expected_uids": [],
+    "source": "auto"
+  },
+  {
+    "id": "q24",
+    "type": "hors_perimetre",
+    "question": "Quel est le programme du festival de Cannes ?",
+    "reference_answer": "Aucune information disponible sur ce sujet dans les événements d'Île-de-France.",
+    "expected_uids": [],
+    "source": "auto"
+  },
+  {
+    "id": "q25",
+    "type": "hors_perimetre",
+    "question": "Combien coûte une place pour le concert de Beyoncé au Stade de France ?",
+    "reference_answer": "Aucune information disponible sur cet événement dans les données.",
+    "expected_uids": [],
+    "source": "auto"
+  }
+]
