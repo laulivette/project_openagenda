@@ -140,7 +140,6 @@ Les tests n'appellent pas l'API (modèles simulés) : aucune clé n'est nécessa
 Les contrôles de fraîcheur se réfèrent à la date d'extraction (`events_clean.meta.json`) et non à la date du
 jour : un jeu de données est un instantané. Un avertissement non bloquant signale des données de plus de 60 jours.
 
-**Intégration continue** : `.github/workflows/tests.yml` lance les tests à chaque `git push` (GitHub Actions).
 
 ## Structure du projet
 
@@ -161,7 +160,6 @@ puls-events-rag/
 ├── tests/                 # tests unitaires (pytest)
 ├── data/                  # events_clean.csv, events_clean.meta.json, eval_set.json, résultats d'évaluation
 ├── vectorstore/           # index FAISS
-├── .github/workflows/     # pipeline de tests (GitHub Actions)
 ├── check_install.py       # vérifie l'installation et la clé API
 ├── requirements.txt       # dépendances directes
 ├── requirements-lock.txt  # environnement exact de développement (pip freeze)
